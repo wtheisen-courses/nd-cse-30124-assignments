@@ -200,12 +200,12 @@ def _():
  <polyline points="{pts}" fill="none" stroke="#DCB439" stroke-width="5"/>
  <text x="404" y="34" font-family="Inc" font-size="15">1</text><text x="404" y="194" font-family="Inc" font-size="15">−1</text>
  <text x="240" y="150" font-family="Arial" font-size="15" font-weight="bold" fill="#DCB439">tanh</text>
- <text x="300" y="82" font-family="Arial" font-size="14" fill="#999">sigmoid (HW03)</text>
+ <text x="300" y="82" font-family="Arial" font-size="14" fill="#999">sigmoid (HW04)</text>
  <text x="396" y="128" font-family="Inc" font-size="15">a</text>
 </svg>'''
     return title('A Bounded Activation: tanh') + f'''
 <div class="row" style="align-items:center">
- <div style="flex:1.1"><p>The classic recurrent network uses the <b class="def">hyperbolic tangent</b>. It's S-shaped like HW03's sigmoid but centered on zero:
+ <div style="flex:1.1"><p>The classic recurrent network uses the <b class="def">hyperbolic tangent</b>. It's S-shaped like HW04's sigmoid but centered on zero:
  it maps any number into <span class="m">(−1, 1)</span>, with <span class="m">tanh(0) = 0</span>.</p>
  <div class="eq" style="font-size:24px">tanh(a) = <span class="frac"><span>e<sup>a</sup> − e<sup>−a</sup></span><span>e<sup>a</sup> + e<sup>−a</sup></span></span></div>
  <p style="font-size:17px">Slope, needed next week: <span class="m">d tanh(a)/da = 1 − tanh(a)<sup>2</sup></span></p></div>

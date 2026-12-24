@@ -1,17 +1,12 @@
-# HW05: Sorting Without Labels
+# HW05: page recovery and SVM segmentation
 
-The current HW05 uses `unlabeled_archive/` (see its README) and `evidence/homework04/segmented_letter_images/`.
+HW05 (HW04 in Fall 2026) uses:
 
-The files below belong to an earlier proposed version of HW05 and are not used by the current notebook.
+- `scrambled_note_1.png` through `scrambled_note_4.png`: scrambled color page inputs.
+- `mask_page_1.png` through `mask_page_4.png`: reference masks for printed regions.
 
-## Earlier proposal: PCA and k-means segmentation
+Use page 1 for training, page 2 for validation, and pages 3–4 for held-out evaluation. These files were verified against the original Lab02 source bundle. They are not the different masks from the Spring 2026 HW03.
 
-This bundle lets the proposed Fall 2026 HW05 start independently of a student's HW04 run.
+The assignment exports recovered pages and SVM predictions. A frozen copy is supplied in `evidence/homework01/` so students can begin HW01 independently.
 
-- `recovered_page_1.png` through `recovered_page_4.png`: restored RGB pages from the saved HW04 reference run.
-- `mask_page_1.png` through `mask_page_4.png`: reference masks, pixel-identical to the HW04 masks.
-- `svm_mask_1.png` through `svm_mask_4.png`: frozen SVM predictions from that HW04 run for comparison.
-
-Use page 1 to fit the unsupervised pipeline, page 2 for validation, and pages 3–4 for final evaluation. Use the notebook's label-free rule to identify the ink cluster; do not use held-out masks to choose cluster labels.
-
-The recovered pages and SVM masks were verified byte-for-byte against the saved HW04 outputs. Reference masks describe printed regions, not character identities.
+The existing `emnist_balanced_small/` and `segmented_letter_images/` subfolders belong to the older neural-network assignment and remain here for compatibility; they are not inputs to this HW05.
