@@ -12,7 +12,7 @@ This is the [CSE-30124] homeworks repository for:
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wtheisen-courses/nd-cse-30124-assignments/blob/main/labs/lab00/lab00.ipynb)
 
 ### Homework 01
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wtheisen-courses/nd-cse-30124-assignments/blob/main/homeworks/homework01/homework01.ipynb)
+Not posted yet.
 
 ### Lab 01
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wtheisen-courses/nd-cse-30124-assignments/blob/main/labs/lab01/lab01.ipynb)

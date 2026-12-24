@@ -1,14 +1,22 @@
-# HW03: witness classification
+# HW03: balloon-preparation gas records
 
-The current perceptron and logistic-regression assignment uses four tables:
+These fictional records support the current CSE 30124 Homework 03 assignment.
+All four CSV files are used by the published notebook.
 
 | File | Purpose |
 |---|---|
-| `historical.csv` | Training statements. |
-| `validation.csv` | Choose the follow-up threshold. |
-| `mansion_resolved.csv` | Held-out evaluation; open after choosing the threshold. |
-| `mansion_leads.csv` | Unlabeled leads to rank; no accuracy can be calculated. |
+| `historical.csv` | 12 earlier balloon-filling jobs; fit model weights and scaling here. |
+| `case_validation.csv` | 12 separate experiments; select polynomial degree and regularization here. |
+| `mansion.csv` | 13 held-out party-preparation jobs, including `SCENE01`; open only after model selection. |
+| `hw01_quinn_statements.csv` | Quinn’s statements carried forward from HW02; loaded by the setup cell. |
 
-Inputs are `details_matched` and `details_repeated`; `corroborated` is the 0/1 target in the labeled tables. IDs and narrative text are not model features. These records are synthetic classroom evidence.
+The three measurement tables contain `trial_id`, `balloon_volume_liters`, and
+`mass_loss_g`. Use balloon volume as the input and mass loss as the target;
+`trial_id` is an identifier, not a model feature.
 
-Legacy letter images were retired from this folder and remain in Git history. The proposed HW04 and HW05 have their own verified image bundles.
+Run the notebook’s setup cell to obtain a fresh copy in Colab. For an existing
+local checkout, run `git pull --ff-only`.
+
+Earlier datasets, raw logs, intermediate tables, and the instructor’s data
+generator were removed from this student-facing folder. They remain available
+in repository history before the cleanup commit.
