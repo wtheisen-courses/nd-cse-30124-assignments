@@ -1,8 +1,8 @@
-# HW01: Sorting Without Labels
+# HW01: k-means and PCA
 
-The current HW01 uses `unlabeled_archive/` (see its README) and `evidence/homework05/segmented_letter_images/`.
+The current HW01 uses `interviews.csv`: 120 synthetic interviews, each with ten answers and the polygraph's lying probability for each answer.
 
-The files below belong to an earlier proposed version of HW01 and are not used by the current notebook.
+Everything else here, `unlabeled_archive/` included, belongs to earlier versions of HW01 and is not used by the current notebook.
 
 ## Earlier proposal: PCA and k-means segmentation
 
